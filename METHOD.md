@@ -16,6 +16,21 @@ A change is logged when a company's climate target, date, number or reporting di
 
 Improvements are logged under the same rules as setbacks.
 
+## What a target covers
+
+Every entry says what kind of company it is and what its target covers.
+
+| Term | Meaning |
+|---|---|
+| Own operations | Scope 1 and 2: what the company burns or releases, and the power it buys |
+| Value chain | Also Scope 3: suppliers, customers using the product, and other indirect emissions |
+| Financed emissions | For banks, the emissions of the companies and loans they finance. Part of Scope 3 |
+| Absolute | A cut in total emissions |
+| Per unit | A cut per barrel, tonne or dollar. Total emissions can still rise |
+| Net | Offsets can count toward the target |
+
+If a document does not say what a target covers, the entry says so. The log does not rate whether a target is realistic or ambitious.
+
 ## Evidence rules
 
 1. **Two dated documents.** One shows the promise, one shows the change. Company reports, filings and news releases come first.
@@ -52,7 +67,7 @@ Most quotes were matched against the text of the original document. These were r
 
 - **Web pages, read online:** Canadian Natural's reporting page, the Saskatchewan committee record, the Cenovus and Imperial news releases.
 - **Reports viewed on screen:** Suncor 2023, Suncor 2025, Nutrien 2025, TD 2025, Loblaw's two disclosure reports, and Metro's 2025 report, 2026 report and new plan.
-- **Reports read through a web reader, not matched against the file itself:** BMO 2021, TD 2024, Irving Oil 2023, Loblaw's 2024 ESG Report, its 2025 Live Life Well Report, and Metro's 2026 annual report. Irving Oil's own link to its 2023 report no longer opened on December 26, 2026.
+- **Reports read through a web reader, not matched against the file itself:** BMO 2021, Suncor's 2023 Climate Report, TD 2024, Irving Oil 2023, Loblaw's 2024 ESG Report, its 2025 Live Life Well Report, and Metro's 2026 annual report. The company links to Irving Oil's 2023 report and Suncor's 2023 Climate Report no longer opened on December 26, 2026.
 
 ## Use of AI
 

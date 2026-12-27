@@ -2,6 +2,10 @@
 
 **Type:** Replaced
 
+**Kind of company:** Telecom
+
+**What the target covers.** The old goal was for Telus's operations. The report does not list the scopes, but tracks progress with Scope 1 and 2. The new net zero target covers its whole value chain, including suppliers and customers.
+
 **Before.** The *2024 Sustainability and ESG Report* lists the goal "Net carbon-neutral operations", with a target year of "2030 or sooner", as on track (p. 16).
 
 **After.** A footnote in the *2025 Sustainability and ESG Report* says "TELUS is replacing its carbon-neutral target with targets that support achieving absolute emissions reductions across our value chain" (p. 16, footnote 6). Its targets now include:

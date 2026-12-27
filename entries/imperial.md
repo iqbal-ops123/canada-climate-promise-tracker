@@ -2,6 +2,10 @@
 
 **Type:** Not reported
 
+**Kind of company:** Oil and gas
+
+**What the target covers.** Imperial's own operated sites. The net zero goal is for Scope 1 and 2. The 2030 goal is per barrel and only for the oil sands, so total emissions could rise while it is met. Neither goal, as described in the pages read, covers customers burning the fuel.
+
 **Before.** The 2023 annual financial statements and management's discussion describe "a company-wide goal to achieve net zero emissions (Scope 1 and 2) by 2050 in its operated assets" (p. 10). They also give an "emission intensity reduction goal of 30 percent by 2030 for operated oil sands facilities when compared to 2016 levels" (p. 11).
 
 **After.** Neither goal appears in the same document for 2025.

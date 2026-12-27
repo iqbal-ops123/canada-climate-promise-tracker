@@ -2,6 +2,10 @@
 
 **Type:** Will be missed
 
+**Kind of company:** Grocery
+
+**What the target covers.** One truck fleet only: the short-haul trucks Loblaw owns and runs. It is not Loblaw's main climate target. Those cover its stores and operations, and its supply chain by 2050.
+
 **Before.** The *2024 Early Release of Priority ESG Disclosures*, dated February 2025, lists a target to "Operate a zero emissions short-haul outbound corporately owned and operated truck fleet by 2030" (p. 8).
 
 **After.** The *2025 Priority ESG Disclosure Report*, dated February 2026, refers to its "aspirational 2030 target for a zero-emissions short-haul truck fleet" and says "this ambition will not be met in the 2030 timeframe" (p. 10).

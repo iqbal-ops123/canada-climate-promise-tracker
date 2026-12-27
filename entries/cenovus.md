@@ -2,6 +2,10 @@
 
 **Type:** Not reported
 
+**Kind of company:** Oil and gas
+
+**What the target covers.** Cenovus's own operations (Scope 1 and 2), counted by its ownership share. It does not cover emissions from customers burning the fuel it sells.
+
 **Before.** The June 29, 2023 news release for its 2022 ESG report describes "reducing absolute net equity-based scope 1 and 2 GHG emissions by 35% by year-end 2035 from 2019 levels" and a "long-term ambition to achieve net zero GHG emissions from operations by 2050."
 
 **After.** The *2025 CSR Report*, with forward-looking information dated May 6, 2026, says: "This report does not include information on our environmental performance or initiatives" (p. 2).

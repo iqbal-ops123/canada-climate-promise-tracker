@@ -2,6 +2,10 @@
 
 **Type:** Retired
 
+**Kind of company:** Fertilizer
+
+**What the target covers.** Nutrien's own operations (Scope 1 and 2), for each tonne of product. Total emissions could rise while it is met. It does not cover suppliers or what happens when farmers use the fertilizer. Nutrien estimates those two make up about 90% of its other (Scope 3) emissions (2024 report, p. 24).
+
 **Before.** The *2024 Sustainability Report* lists a target to cut Scope 1 and 2 emissions for each tonne of product by at least 30% by 2030, from 2018. It says the target "will not be achieved by 2030 and is currently under review" (p. 10).
 
 **After.** The *2025 Sustainability Report* says "we retired our 30 percent emissions intensity reduction target in 2025" (p. 16).

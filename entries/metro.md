@@ -2,6 +2,10 @@
 
 **Type:** Weakened
 
+**Kind of company:** Grocery
+
+**What the target covers.** Metro's own operations (Scope 1 and 2). These were 4.21% of its total emissions in the 2025 report (p. 24). Most of the rest comes from the goods it buys, which had separate targets.
+
 **Before.** The *2025 Corporate Responsibility Report* lists the target "Reduce absolute Scopes 1 and 2 GHG emissions by 42% by 2030", from a 2023 baseline (p. 25). It says Metro "continues to uphold its five near-term GHG reduction targets" (p. 23). The other four covered suppliers and Scope 3 emissions.
 
 **After.** The *2026 Corporate Responsibility Report* says "achieving our 2030 target for Scopes 1 and 2 emissions will be delayed" (p. 24) and "We actualized our targets" (p. 25). The new *2027-2031 CR Plan*, released in December 2026, says "Aim for an absolute reduction in our Scope 1 and Scope 2 GHG emissions relative to 2023" (p. 8). It gives no percentage. Its objectives run to the end of fiscal 2031 unless stated otherwise (p. 4).

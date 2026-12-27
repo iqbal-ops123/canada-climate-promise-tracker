@@ -2,6 +2,10 @@
 
 **Type:** Retired
 
+**Kind of company:** Oil refining
+
+**What the target covers.** Irving Oil's own operations (Scope 1 and 2), including its refineries in Canada and Ireland. It does not cover emissions from customers burning the fuel.
+
 **Before.** The *2023 Report on Sustainability* set a target to "Achieve a 30% reduction in greenhouse gas emissions by the end of 2030", compared with 2005 (p. 18). It also aimed to take active steps toward net zero by 2050. A [2022 news story](https://ca.finance.yahoo.com/news/irving-oil-calls-for-climate-accountability-but-where-are-its-emissions-numbers-194417033.html) describes the same goals, without the base year, citing the company's 2021 sustainability report.
 
 **After.** The *2025 Report to Community*, issued in September 2026, says "We are responding by retiring our stewardship of such targets while continuing to hold ourselves and our teams accountable for always doing better" (p. 1).

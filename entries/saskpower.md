@@ -2,6 +2,10 @@
 
 **Type:** Not reported
 
+**Kind of company:** Power utility
+
+**What the target covers.** Emissions from making electricity, at SaskPower's own plants and at the independent producers that supply its grid (2023-24 report, p. 31).
+
 **Before.** The *2023-24 Annual Report* describes "a target of a 50% reduction in GHG emissions by 2030, as compared to 2005 levels" (p. 12). A chart in the same report puts that level at 7.1 megatonnes.
 
 **After.** The *2024-25 Annual Report* does not mention the 2030 target, though it still lists yearly emissions (p. 118). The *2025-26 Annual Report* has neither the target nor the emissions table. It refers to "achieving carbon neutrality by 2050" (p. 15). It also reports a program to extend the life of all seven of SaskPower's coal-fired units.
