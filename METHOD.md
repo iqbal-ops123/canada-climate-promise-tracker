@@ -10,6 +10,7 @@ A change is logged when a company's climate target, date, number or reporting di
 | Retired | The company ended the target and has not set a new one |
 | Not reported | The target is missing from the newer report, with no statement that it was dropped |
 | Will be missed | The company says it will not meet the target on time, and has not said it ended it |
+| Met | The company reports meeting the target, and the newest documents do not say what comes next |
 | Met and renewed | The company reports meeting the target and set a new one |
 | Met, then ended | The company reports meeting the target and says it will not keep it going |
 | Weakened / Strengthened | Same target, with a changed number, date or scope |
